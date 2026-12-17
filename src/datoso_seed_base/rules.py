@@ -1,6 +1,7 @@
 """Rules for the 'base' seed."""
 from datoso_seed_base.dats import BaseDat
 
+# Template: replace with header fields your DATs really have (see docs/seeds/writing-a-seed.md).
 rules = [
     {
         'name': 'Base Dat',
